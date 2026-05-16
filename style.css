@@ -1,0 +1,127 @@
+/* CSS Variables for our Green African Luxury Theme */
+:root {
+    --deep-forest: #1b4332;
+    --safari-green: #2d6a4f;
+    --luxe-gold: #d4af37;
+    --text-light: #f8f9fa;
+}
+
+/* Reset margins and ensure the background covers the whole screen */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* The Gateway Background */
+.gateway-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center;     /* Centers vertically */
+    
+    /* High-quality Unsplash placeholder image with a deep green gradient overlay */
+    background-image: 
+        linear-gradient(rgba(27, 67, 50, 0.7), rgba(27, 67, 50, 0.7)), 
+        url('images/index_back.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* The Transparent Authentication Box (Glassmorphism) */
+.auth-box {
+    background: rgba(255, 255, 255, 0.1); /* Slight white transparency */
+    backdrop-filter: blur(12px);          /* The frosted glass blur */
+    -webkit-backdrop-filter: blur(12px);  /* Safari support */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 3rem 2.5rem;
+    border-radius: 16px;
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    color: var(--text-light);
+}
+
+.auth-box h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.auth-box p {
+    margin-top: 0.5rem;
+    margin-bottom: 2.5rem;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Input Fields */
+.input-group {
+    margin-bottom: 1.5rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    box-sizing: border-box;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-group input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.input-group input:focus {
+    border-color: var(--luxe-gold);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* The Centered Main Button */
+.enter-btn {
+    background-color: var(--luxe-gold);
+    color: #111;
+    border: none;
+    padding: 16px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.enter-btn:hover {
+    background-color: #f1c40f;
+    transform: translateY(-2px); /* Slight lift effect on hover */
+}
+
+/* Extra Links */
+.auth-links {
+    margin-top: 20px;
+    font-size: 0.85rem;
+}
+
+.auth-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    opacity: 0.7;
+    transition: opacity 0.3s, color 0.3s;
+}
+
+.auth-links a:hover {
+    opacity: 1;
+    color: var(--luxe-gold);
+}
