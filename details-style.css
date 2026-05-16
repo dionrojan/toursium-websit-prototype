@@ -1,0 +1,192 @@
+/* Basic Reset & Fonts */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: #f8f9fa; /* Very light grey */
+    color: #333;
+}
+
+/* Navbar (Matches Locations Page) */
+.navbar {
+    background-color: #1b4332;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar .nav-link {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 6px 12px;
+    border-radius: 4px;
+    margin-left: 10px;
+}
+
+.navbar .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Large Hero Image */
+.hero-section {
+    height: 400px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1600&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin: 0 0 10px 0;
+    letter-spacing: 2px;
+}
+
+.hero-text p {
+    font-size: 20px;
+    margin: 0;
+    color: #d4af37; /* Gold accent */
+}
+
+/* Main Layout: Flexbox for Two Columns */
+.content-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px; /* Space between columns */
+}
+
+/* Left Column: Information */
+.info-column {
+    flex: 2; /* Takes up 2 parts of the space (wider) */
+}
+
+.info-column h2, .info-column h3 {
+    color: #1b4332;
+}
+
+.info-column p {
+    line-height: 1.6;
+    color: #555;
+}
+
+.highlights-list {
+    line-height: 1.8;
+    color: #444;
+}
+
+.itinerary-day {
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    border-left: 4px solid #2d6a4f;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.itinerary-day strong {
+    color: #1b4332;
+    font-size: 16px;
+}
+
+/* Right Column: Booking Box */
+.booking-column {
+    flex: 1; /* Takes up 1 part of the space (narrower) */
+}
+
+.booking-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    
+    /* This makes the box "sticky" so it follows the user as they scroll down */
+    position: sticky;
+    top: 20px; 
+}
+
+.price-large {
+    font-size: 32px;
+    font-weight: bold;
+    color: #1b4332;
+    margin-bottom: 5px;
+}
+
+.price-large span {
+    font-size: 16px;
+    color: #666;
+    font-weight: normal;
+}
+
+.duration {
+    color: #555;
+    margin-top: 0;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 20px 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+}
+
+select, input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.book-btn {
+    width: 100%;
+    background-color: #d4af37;
+    color: black;
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.book-btn:hover {
+    background-color: #f1c40f;
+}
+
+.small-text {
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    margin-top: 15px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 800px) {
+    .content-container {
+        flex-direction: column; /* Stacks the columns on top of each other on mobile */
+    }
+}

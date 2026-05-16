@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savanna Luxe - Serengeti Details</title>
+    <link rel="stylesheet" href="details-style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">Savanna Luxe</div>
+        <nav>
+            <a href="locations.html" class="nav-link">← Back to Destinations</a>
+            <a href="index.html" class="nav-link">Logout</a>
+        </nav>
+    </header>
+
+    <!-- Hero Image Section -->
+    <div class="hero-section">
+        <div class="hero-text">
+            <h1>Serengeti Safari</h1>
+            <p>The Ultimate Wildlife Adventure</p>
+        </div>
+    </div>
+
+    <!-- Main Content: Two Column Layout -->
+    <main class="content-container">
+        
+        <!-- Left Column: Information -->
+        <div class="info-column">
+            <h2>About This Journey</h2>
+            <p>Experience the vast Tanzanian plains like never before. This exclusive 5-day safari places you right in the heart of the Great Migration. Stay in premium, eco-friendly luxury tents and enjoy private game drives with expert local guides.</p>
+            
+            <h3>Highlights</h3>
+            <ul class="highlights-list">
+                <li>Exclusive access to private wildlife reserves.</li>
+                <li>Luxury tented accommodations with en-suite amenities.</li>
+                <li>Hot air balloon sunrise tour over the plains.</li>
+                <li>Gourmet dining under the African stars.</li>
+            </ul>
+
+            <h3>Sample Itinerary</h3>
+            <div class="itinerary-day">
+                <strong>Day 1: Arrival & Sunset Drive</strong>
+                <p>Arrive at Kilimanjaro Airport. Private transfer to your luxury lodge. Enjoy an introductory evening game drive followed by a welcome dinner.</p>
+            </div>
+            <div class="itinerary-day">
+                <strong>Day 2: The Great Migration</strong>
+                <p>A full day tracking the massive herds of wildebeest and zebra across the central plains. Picnic lunch in the bush.</p>
+            </div>
+            <div class="itinerary-day">
+                <strong>Day 3: Big Cat Tracking</strong>
+                <p>Focus on spotting lions, leopards, and cheetahs. Return to camp for an evening fire-side cultural exchange.</p>
+            </div>
+        </div>
+
+        <!-- Right Column: Booking Action Box -->
+        <div class="booking-column">
+            <div class="booking-box">
+                <div class="price-large">$4,500 <span>/ per person</span></div>
+                <p class="duration">Duration: 5 Days / 4 Nights</p>
+                
+                <hr>
+                
+                <!-- Notice the new 'onsubmit' added to the form tag below -->
+                <form action="#" method="GET" onsubmit="showBookingAlert(event)">
+                    <label for="dates">Select Available Dates:</label>
+                    <select id="dates" name="dates">
+                        <option value="june">June 12 - June 16, 2024</option>
+                        <option value="july">July 05 - July 09, 2024</option>
+                        <option value="august">August 20 - August 24, 2024</option>
+                    </select>
+
+                    <label for="guests">Number of Guests:</label>
+                    <input type="number" id="guests" name="guests" min="1" max="6" value="2">
+                    
+                    <button type="submit" class="book-btn">Request to Book</button>
+                </form>
+                <p class="small-text">You won't be charged yet.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- JavaScript for the Alert Popup -->
+    <script>
+        function showBookingAlert(event) {
+            // This stops the page from reloading instantly when you click the button
+            event.preventDefault(); 
+            
+            // This creates the popup message
+            alert("Thank you! Your booking request for the Serengeti Safari has been received. Our luxury concierge will contact you shortly to confirm your dates.");
+        }
+    </script>
+
+</body>
+</html>
